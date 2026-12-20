@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="runner.RunCucumberTest" time="1.369" tests="18" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="D:\AST-lab-project\Part-A-Cucumber\target\test-classes;D:\AST-lab-project\Part-A-Cucumber\target\classes;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-java\7.20.1\cucumber-java-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-core\7.20.1\cucumber-core-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-gherkin\7.20.1\cucumber-gherkin-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.20.1\cucumber-gherkin-messages-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\datatable\7.20.1\datatable-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-plugin\7.20.1\cucumber-plugin-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\docstring\7.20.1\docstring-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\html-formatter\21.7.0\html-formatter-21.7.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\MA LAPTOP\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.20.1\cucumber-junit-platform-engine-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\platform\junit-platform-engine\1.11.3\junit-platform-engine-1.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\platform\junit-platform-commons\1.11.3\junit-platform-commons-1.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-picocontainer\7.20.1\cucumber-picocontainer-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\org\picocontainer\picocontainer\2.15\picocontainer-2.15.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\platform\junit-platform-suite\1.11.3\junit-platform-suite-1.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\platform\junit-platform-suite-api\1.11.3\junit-platform-suite-api-1.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.11.3\junit-platform-suite-engine-1.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.11.3\junit-platform-suite-commons-1.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\platform\junit-platform-launcher\1.11.3\junit-platform-launcher-1.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.3\junit-jupiter-5.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.3\junit-jupiter-api-5.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.3\junit-jupiter-params-5.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.3\junit-jupiter-engine-5.11.3.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Karachi"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21\bin"/>
+    <property name="sun.java.command" value="C:\Users\MA LAPTOP\AppData\Local\Temp\surefire2335752122067662888\surefirebooter-20261220095700097_3.jar C:\Users\MA LAPTOP\AppData\Local\Temp\surefire2335752122067662888 2026-12-20T09-56-59_333-jvmRun1 surefire-20261220095700097_1tmp surefire_0-20261220095700097_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\AST-lab-project\Part-A-Cucumber\target\test-classes;D:\AST-lab-project\Part-A-Cucumber\target\classes;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-java\7.20.1\cucumber-java-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-core\7.20.1\cucumber-core-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-gherkin\7.20.1\cucumber-gherkin-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.20.1\cucumber-gherkin-messages-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\datatable\7.20.1\datatable-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-plugin\7.20.1\cucumber-plugin-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\docstring\7.20.1\docstring-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\html-formatter\21.7.0\html-formatter-21.7.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\MA LAPTOP\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.20.1\cucumber-junit-platform-engine-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\platform\junit-platform-engine\1.11.3\junit-platform-engine-1.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\platform\junit-platform-commons\1.11.3\junit-platform-commons-1.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-picocontainer\7.20.1\cucumber-picocontainer-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\org\picocontainer\picocontainer\2.15\picocontainer-2.15.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\platform\junit-platform-suite\1.11.3\junit-platform-suite-1.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\platform\junit-platform-suite-api\1.11.3\junit-platform-suite-api-1.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.11.3\junit-platform-suite-engine-1.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.11.3\junit-platform-suite-commons-1.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\platform\junit-platform-launcher\1.11.3\junit-platform-launcher-1.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.3\junit-jupiter-5.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.3\junit-jupiter-api-5.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.3\junit-jupiter-params-5.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.3\junit-jupiter-engine-5.11.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\MA LAPTOP"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\AST-lab-project\Part-A-Cucumber"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\MA LAPTOP\AppData\Local\Temp\surefire2335752122067662888\surefirebooter-20261220095700097_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.9+7-LTS-338"/>
+    <property name="user.name" value="MA LAPTOP"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\MA LAPTOP\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\MALAPT~1\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.9"/>
+    <property name="user.dir" value="D:\AST-lab-project\Part-A-Cucumber"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\MongoDB\Server\8.0\bin;C:\Program Files\Java\jdk-21\bin;C:\Program Files\WSL\;C:\Program Files\Kubernetes\Minikube;C:\Users\MA LAPTOP\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\MA LAPTOP\AppData\Local\Programs\Python\Python314\;C:\Users\MA LAPTOP\AppData\Local\Programs\Python\Launcher\;C:\Users\MA LAPTOP\AppData\Local\Microsoft\WindowsApps;C:\Users\MA LAPTOP\AppData\Local\Programs\Microsoft VS Code\bin;C:\sonarqube-25.12.0.117093\bin;C:\Program Files\Java\jdk-17\bin;C:\apache-maven-3.9.11\bin;C:\sonar-scanner-8.0.1.6346-windows-x64\bin;C:\Users\MA LAPTOP\AppData\Roaming\npm;C:\Program Files\mongosh\;C:\Users\MA LAPTOP\AppData\Local\Android\Sdk;C:\Users\MA LAPTOP\AppData\Local\Android\Sdk\platform-tools;C:\Users\MA LAPTOP\AppData\Local\Android\Sdk\emulator;C:\Users\MA LAPTOP\AppData\Local\Programs\DockerDesktop\resources\bin;C:\flutter\flutter\bin;C:\Users\MA LAPTOP\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\MA LAPTOP\AppData\Local\Microsoft\WinGet\Packages\Kubernetes.kubectl_Microsoft.Winget.Source_8wekyb3d8bbwe;D:\apache-maven-3.10.3\bin;;c:\Users\MA LAPTOP\.vscode\extensions\vscjava.vscode-java-debug-0.60.1\bundled\scripts\noConfigScripts;c:\Users\MA LAPTOP\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\MA LAPTOP\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.9+7-LTS-338"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="Add one item" classname="Shopping cart basics" time="0.278">
+    <system-out><![CDATA[
+@smoke @regression
+Scenario: Add one item                  &amp#27;[90m# features/cart.feature:6&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty shopping cart&amp#27;[0m          &amp#27;[90m# steps.CartActionSteps.emptyCart()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m        &amp#27;[90m# steps.CartActionSteps.addItem(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action should succeed&amp#27;[0m        &amp#27;[90m# steps.CartAssertionSteps.success()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe quantity of &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m should be &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m &amp#27;[90m# steps.CartAssertionSteps.quantity(java.lang.String,int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m2.0&amp#27;[0m        &amp#27;[90m# steps.CartAssertionSteps.subtotal(double)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Adding the same item twice increases its quantity" classname="Shopping cart basics" time="0.061">
+    <system-out><![CDATA[
+@regression
+Scenario: Adding the same item twice increases its quantity &amp#27;[90m# features/cart.feature:14&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty shopping cart&amp#27;[0m                              &amp#27;[90m# steps.CartActionSteps.emptyCart()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m                            &amp#27;[90m# steps.CartActionSteps.addItem(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action should succeed&amp#27;[0m                            &amp#27;[90m# steps.CartAssertionSteps.success()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m2&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m                            &amp#27;[90m# steps.CartActionSteps.addItem(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action should succeed&amp#27;[0m                            &amp#27;[90m# steps.CartAssertionSteps.success()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe quantity of &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m should be &amp#27;[0m&amp#27;[32m&amp#27;[1m3&amp#27;[0m                     &amp#27;[90m# steps.CartAssertionSteps.quantity(java.lang.String,int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m6.0&amp#27;[0m                            &amp#27;[90m# steps.CartAssertionSteps.subtotal(double)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Remove an item" classname="Shopping cart basics" time="0.028">
+    <system-out><![CDATA[
+@smoke @regression
+Scenario: Remove an item                     &amp#27;[90m# features/cart.feature:24&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty shopping cart&amp#27;[0m               &amp#27;[90m# steps.CartActionSteps.emptyCart()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m2&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Notebook"&amp#27;[0m         &amp#27;[90m# steps.CartActionSteps.addItem(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer removes &amp#27;[0m&amp#27;[32m&amp#27;[1m"Notebook"&amp#27;[0m       &amp#27;[90m# steps.CartActionSteps.removeItem(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action should succeed&amp#27;[0m             &amp#27;[90m# steps.CartAssertionSteps.success()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe quantity of &amp#27;[0m&amp#27;[32m&amp#27;[1m"Notebook"&amp#27;[0m&amp#27;[32m should be &amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m &amp#27;[90m# steps.CartAssertionSteps.quantity(java.lang.String,int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m0.0&amp#27;[0m             &amp#27;[90m# steps.CartAssertionSteps.subtotal(double)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="An empty cart costs nothing" classname="Shopping cart basics" time="0.026">
+    <system-out><![CDATA[
+@smoke @regression
+Scenario: An empty cart costs nothing     &amp#27;[90m# features/cart.feature:33&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty shopping cart&amp#27;[0m            &amp#27;[90m# steps.CartActionSteps.emptyCart()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m0.0&amp#27;[0m         &amp#27;[90m# steps.CartAssertionSteps.subtotal(double)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping charge should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m &amp#27;[90m# steps.CartAssertionSteps.shipping(java.math.BigDecimal)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe total should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m           &amp#27;[90m# steps.CartAssertionSteps.total(java.math.BigDecimal)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Calculate the subtotal of mixed items" classname="Shopping cart basics" time="0.03">
+    <system-out><![CDATA[
+@regression
+Scenario: Calculate the subtotal of mixed items &amp#27;[90m# features/cart.feature:40&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty shopping cart&amp#27;[0m                  &amp#27;[90m# steps.CartActionSteps.emptyCart()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m2&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m                &amp#27;[90m# steps.CartActionSteps.addItem(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action should succeed&amp#27;[0m                &amp#27;[90m# steps.CartAssertionSteps.success()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m3&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Notebook"&amp#27;[0m           &amp#27;[90m# steps.CartActionSteps.addItem(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action should succeed&amp#27;[0m                &amp#27;[90m# steps.CartAssertionSteps.success()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe cart should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m             &amp#27;[90m# steps.CartAssertionSteps.contains(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe cart should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"Notebook"&amp#27;[0m        &amp#27;[90m# steps.CartAssertionSteps.contains(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m19.0&amp#27;[0m               &amp#27;[90m# steps.CartAssertionSteps.subtotal(double)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Charge shipping for a small order" classname="Shopping cart basics" time="0.025">
+    <system-out><![CDATA[
+@regression
+Scenario: Charge shipping for a small order &amp#27;[90m# features/cart.feature:51&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty shopping cart&amp#27;[0m              &amp#27;[90m# steps.CartActionSteps.emptyCart()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Backpack"&amp#27;[0m       &amp#27;[90m# steps.CartActionSteps.addItem(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action should succeed&amp#27;[0m            &amp#27;[90m# steps.CartAssertionSteps.success()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping charge should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$5.00&amp#27;[0m   &amp#27;[90m# steps.CartAssertionSteps.shipping(java.math.BigDecimal)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe total should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$45.00&amp#27;[0m            &amp#27;[90m# steps.CartAssertionSteps.total(java.math.BigDecimal)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Shipping is free for a qualifying order" classname="Shopping cart basics" time="0.023">
+    <system-out><![CDATA[
+@smoke @regression
+Scenario: Shipping is free for a qualifying order &amp#27;[90m# features/cart.feature:59&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty shopping cart&amp#27;[0m                    &amp#27;[90m# steps.CartActionSteps.emptyCart()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Headphones"&amp#27;[0m           &amp#27;[90m# steps.CartActionSteps.addItem(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action should succeed&amp#27;[0m                  &amp#27;[90m# steps.CartAssertionSteps.success()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping charge should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m         &amp#27;[90m# steps.CartAssertionSteps.shipping(java.math.BigDecimal)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe total should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$60.00&amp#27;[0m                  &amp#27;[90m# steps.CartAssertionSteps.total(java.math.BigDecimal)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Refuse a quantity of zero" classname="Shopping cart basics" time="0.018">
+    <system-out><![CDATA[
+@negative @regression
+Scenario: Refuse a quantity of zero                               &amp#27;[90m# features/cart.feature:67&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty shopping cart&amp#27;[0m                                    &amp#27;[90m# steps.CartActionSteps.emptyCart()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m                                  &amp#27;[90m# steps.CartActionSteps.addItem(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action should give error &amp#27;[0m&amp#27;[32m&amp#27;[1m"Quantity must be at least 1"&amp#27;[0m &amp#27;[90m# steps.CartAssertionSteps.error(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe quantity of &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m should be &amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m                           &amp#27;[90m# steps.CartAssertionSteps.quantity(java.lang.String,int)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Refuse an eleventh unit" classname="Shopping cart basics" time="0.016">
+    <system-out><![CDATA[
+@negative @regression
+Scenario: Refuse an eleventh unit                            &amp#27;[90m# features/cart.feature:74&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty shopping cart&amp#27;[0m                               &amp#27;[90m# steps.CartActionSteps.emptyCart()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m10&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m                             &amp#27;[90m# steps.CartActionSteps.addItem(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m                             &amp#27;[90m# steps.CartActionSteps.addItem(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action should give error &amp#27;[0m&amp#27;[32m&amp#27;[1m"Maximum quantity is 10"&amp#27;[0m &amp#27;[90m# steps.CartAssertionSteps.error(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe quantity of &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m should be &amp#27;[0m&amp#27;[32m&amp#27;[1m10&amp#27;[0m                     &amp#27;[90m# steps.CartAssertionSteps.quantity(java.lang.String,int)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="A removed item is no longer present" classname="Shopping cart basics" time="0.026">
+    <system-out><![CDATA[
+@negative @regression
+Scenario: A removed item is no longer present &amp#27;[90m# features/cart.feature:82&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty shopping cart&amp#27;[0m                &amp#27;[90m# steps.CartActionSteps.emptyCart()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m               &amp#27;[90m# steps.CartActionSteps.addItem(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe customer adds &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Notebook"&amp#27;[0m          &amp#27;[90m# steps.CartActionSteps.addItem(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer removes &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m             &amp#27;[90m# steps.CartActionSteps.removeItem(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action should succeed&amp#27;[0m              &amp#27;[90m# steps.CartAssertionSteps.success()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe cart should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"Notebook"&amp#27;[0m      &amp#27;[90m# steps.CartAssertionSteps.contains(java.lang.String)&amp#27;[0m
+  &amp#27;[32mBut &amp#27;[0m&amp#27;[32mthe cart should not contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m       &amp#27;[90m# steps.CartAssertionSteps.absent(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m5.0&amp#27;[0m              &amp#27;[90m# steps.CartAssertionSteps.subtotal(double)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.1" classname="Discounts and boundary values" time="0.041">
+    <system-out><![CDATA[
+@regression
+Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features/discounts.feature:29&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty shopping cart&amp#27;[0m                            &amp#27;[90m# steps.CartActionSteps.emptyCart()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer adds these items&amp#27;[0m                     &amp#27;[90m# steps.CartActionSteps.addTable(io.cucumber.datatable.DataTable)&amp#27;[0m
+    | item     | quantity |
+    | Backpack | 1        |
+    | Notebook | 1        |
+    | Notebook | 1        |
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe action should succeed&amp#27;[0m                           &amp#27;[90m# steps.CartAssertionSteps.success()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m50.0&amp#27;[0m                         &amp#27;[90m# steps.CartAssertionSteps.subtotal(double)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer applies discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"SAVE10"&amp#27;[0m        &amp#27;[90m# steps.CartActionSteps.discount(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action result should be &amp#27;[0m&amp#27;[32m&amp#27;[1m"SUCCESS"&amp#27;[0m              &amp#27;[90m# steps.CartAssertionSteps.result(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discounted subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$45.00&amp#27;[0m            &amp#27;[90m# steps.CartAssertionSteps.discountSubtotal(java.math.BigDecimal)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping charge should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$5.00&amp#27;[0m                 &amp#27;[90m# steps.CartAssertionSteps.shipping(java.math.BigDecimal)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.2" classname="Discounts and boundary values" time="0.013">
+    <system-out><![CDATA[
+@regression
+Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features/discounts.feature:30&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty shopping cart&amp#27;[0m                            &amp#27;[90m# steps.CartActionSteps.emptyCart()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer adds these items&amp#27;[0m                     &amp#27;[90m# steps.CartActionSteps.addTable(io.cucumber.datatable.DataTable)&amp#27;[0m
+    | item       | quantity |
+    | Headphones | 1        |
+    | Notebook   | 7        |
+    | Pen        | 2        |
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe action should succeed&amp#27;[0m                           &amp#27;[90m# steps.CartAssertionSteps.success()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m99.0&amp#27;[0m                         &amp#27;[90m# steps.CartAssertionSteps.subtotal(double)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer applies discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"SAVE20"&amp#27;[0m        &amp#27;[90m# steps.CartActionSteps.discount(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action result should be &amp#27;[0m&amp#27;[32m&amp#27;[1m"SUCCESS"&amp#27;[0m              &amp#27;[90m# steps.CartAssertionSteps.result(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discounted subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$99.00&amp#27;[0m            &amp#27;[90m# steps.CartAssertionSteps.discountSubtotal(java.math.BigDecimal)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping charge should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m                 &amp#27;[90m# steps.CartAssertionSteps.shipping(java.math.BigDecimal)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.3" classname="Discounts and boundary values" time="0.02">
+    <system-out><![CDATA[
+@regression
+Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features/discounts.feature:31&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty shopping cart&amp#27;[0m                            &amp#27;[90m# steps.CartActionSteps.emptyCart()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer adds these items&amp#27;[0m                     &amp#27;[90m# steps.CartActionSteps.addTable(io.cucumber.datatable.DataTable)&amp#27;[0m
+    | item       | quantity |
+    | Headphones | 1        |
+    | Notebook   | 4        |
+    | Notebook   | 4        |
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe action should succeed&amp#27;[0m                           &amp#27;[90m# steps.CartAssertionSteps.success()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m100.0&amp#27;[0m                        &amp#27;[90m# steps.CartAssertionSteps.subtotal(double)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer applies discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"SAVE20"&amp#27;[0m        &amp#27;[90m# steps.CartActionSteps.discount(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action result should be &amp#27;[0m&amp#27;[32m&amp#27;[1m"SUCCESS"&amp#27;[0m              &amp#27;[90m# steps.CartAssertionSteps.result(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discounted subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$80.00&amp#27;[0m            &amp#27;[90m# steps.CartAssertionSteps.discountSubtotal(java.math.BigDecimal)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping charge should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m                 &amp#27;[90m# steps.CartAssertionSteps.shipping(java.math.BigDecimal)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.4" classname="Discounts and boundary values" time="0.027">
+    <system-out><![CDATA[
+@regression
+Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features/discounts.feature:32&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty shopping cart&amp#27;[0m                            &amp#27;[90m# steps.CartActionSteps.emptyCart()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer adds these items&amp#27;[0m                     &amp#27;[90m# steps.CartActionSteps.addTable(io.cucumber.datatable.DataTable)&amp#27;[0m
+    | item     | quantity |
+    | Backpack | 1        |
+    | Notebook | 1        |
+    | Pen      | 2        |
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe action should succeed&amp#27;[0m                           &amp#27;[90m# steps.CartAssertionSteps.success()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m49.0&amp#27;[0m                         &amp#27;[90m# steps.CartAssertionSteps.subtotal(double)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer applies discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"NONE"&amp#27;[0m          &amp#27;[90m# steps.CartActionSteps.discount(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action result should be &amp#27;[0m&amp#27;[32m&amp#27;[1m"SUCCESS"&amp#27;[0m              &amp#27;[90m# steps.CartAssertionSteps.result(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discounted subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$49.00&amp#27;[0m            &amp#27;[90m# steps.CartAssertionSteps.discountSubtotal(java.math.BigDecimal)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping charge should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$5.00&amp#27;[0m                 &amp#27;[90m# steps.CartAssertionSteps.shipping(java.math.BigDecimal)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.5" classname="Discounts and boundary values" time="0.026">
+    <system-out><![CDATA[
+@regression
+Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features/discounts.feature:33&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty shopping cart&amp#27;[0m                            &amp#27;[90m# steps.CartActionSteps.emptyCart()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer adds these items&amp#27;[0m                     &amp#27;[90m# steps.CartActionSteps.addTable(io.cucumber.datatable.DataTable)&amp#27;[0m
+    | item     | quantity |
+    | Backpack | 1        |
+    | Notebook | 1        |
+    | Notebook | 1        |
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe action should succeed&amp#27;[0m                           &amp#27;[90m# steps.CartAssertionSteps.success()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m50.0&amp#27;[0m                         &amp#27;[90m# steps.CartAssertionSteps.subtotal(double)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer applies discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"NONE"&amp#27;[0m          &amp#27;[90m# steps.CartActionSteps.discount(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action result should be &amp#27;[0m&amp#27;[32m&amp#27;[1m"SUCCESS"&amp#27;[0m              &amp#27;[90m# steps.CartAssertionSteps.result(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discounted subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$50.00&amp#27;[0m            &amp#27;[90m# steps.CartAssertionSteps.discountSubtotal(java.math.BigDecimal)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping charge should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m                 &amp#27;[90m# steps.CartAssertionSteps.shipping(java.math.BigDecimal)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.6" classname="Discounts and boundary values" time="0.024">
+    <system-out><![CDATA[
+@regression
+Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features/discounts.feature:34&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty shopping cart&amp#27;[0m                            &amp#27;[90m# steps.CartActionSteps.emptyCart()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer adds these items&amp#27;[0m                     &amp#27;[90m# steps.CartActionSteps.addTable(io.cucumber.datatable.DataTable)&amp#27;[0m
+    | item     | quantity |
+    | Backpack | 1        |
+    | Notebook | 1        |
+    | Notebook | 2        |
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe action should succeed&amp#27;[0m                           &amp#27;[90m# steps.CartAssertionSteps.success()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m55.0&amp#27;[0m                         &amp#27;[90m# steps.CartAssertionSteps.subtotal(double)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer applies discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"SAVE10"&amp#27;[0m        &amp#27;[90m# steps.CartActionSteps.discount(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action result should be &amp#27;[0m&amp#27;[32m&amp#27;[1m"SUCCESS"&amp#27;[0m              &amp#27;[90m# steps.CartAssertionSteps.result(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discounted subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$49.50&amp#27;[0m            &amp#27;[90m# steps.CartAssertionSteps.discountSubtotal(java.math.BigDecimal)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping charge should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$5.00&amp#27;[0m                 &amp#27;[90m# steps.CartAssertionSteps.shipping(java.math.BigDecimal)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.7" classname="Discounts and boundary values" time="0.022">
+    <system-out><![CDATA[
+@regression
+Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features/discounts.feature:35&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty shopping cart&amp#27;[0m                            &amp#27;[90m# steps.CartActionSteps.emptyCart()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer adds these items&amp#27;[0m                     &amp#27;[90m# steps.CartActionSteps.addTable(io.cucumber.datatable.DataTable)&amp#27;[0m
+    | item     | quantity |
+    | Backpack | 1        |
+    | Notebook | 2        |
+    | Pen      | 3        |
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe action should succeed&amp#27;[0m                           &amp#27;[90m# steps.CartAssertionSteps.success()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m56.0&amp#27;[0m                         &amp#27;[90m# steps.CartAssertionSteps.subtotal(double)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer applies discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"SAVE10"&amp#27;[0m        &amp#27;[90m# steps.CartActionSteps.discount(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action result should be &amp#27;[0m&amp#27;[32m&amp#27;[1m"SUCCESS"&amp#27;[0m              &amp#27;[90m# steps.CartAssertionSteps.result(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discounted subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$50.40&amp#27;[0m            &amp#27;[90m# steps.CartAssertionSteps.discountSubtotal(java.math.BigDecimal)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping charge should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m                 &amp#27;[90m# steps.CartAssertionSteps.shipping(java.math.BigDecimal)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #2.1" classname="Unrecognized discount code" time="0.019">
+    <system-out><![CDATA[
+@regression @negative
+Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features/discounts.feature:41&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty shopping cart&amp#27;[0m                            &amp#27;[90m# steps.CartActionSteps.emptyCart()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe customer adds these items&amp#27;[0m                     &amp#27;[90m# steps.CartActionSteps.addTable(io.cucumber.datatable.DataTable)&amp#27;[0m
+    | item     | quantity |
+    | Backpack | 1        |
+    | Notebook | 1        |
+    | Notebook | 1        |
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe action should succeed&amp#27;[0m                           &amp#27;[90m# steps.CartAssertionSteps.success()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m50.0&amp#27;[0m                         &amp#27;[90m# steps.CartAssertionSteps.subtotal(double)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer applies discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"INVALID"&amp#27;[0m       &amp#27;[90m# steps.CartActionSteps.discount(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action result should be &amp#27;[0m&amp#27;[32m&amp#27;[1m"Invalid code"&amp#27;[0m         &amp#27;[90m# steps.CartAssertionSteps.result(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe discounted subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$50.00&amp#27;[0m            &amp#27;[90m# steps.CartAssertionSteps.discountSubtotal(java.math.BigDecimal)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping charge should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m                 &amp#27;[90m# steps.CartAssertionSteps.shipping(java.math.BigDecimal)&amp#27;[0m
+]]></system-out>
+  </testcase>
+</testsuite>
