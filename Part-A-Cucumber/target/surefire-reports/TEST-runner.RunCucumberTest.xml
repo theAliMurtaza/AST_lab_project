@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="runner.RunCucumberTest" time="1.369" tests="18" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="runner.RunCucumberTest" time="1.813" tests="18" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -10,12 +10,13 @@
     <property name="user.variant" value=""/>
     <property name="java.vendor.url" value="https://java.oracle.com/"/>
     <property name="user.timezone" value="Asia/Karachi"/>
+    <property name="cucumber. filter.tags" value="@regression"/>
     <property name="os.name" value="Windows 10"/>
     <property name="java.vm.specification.version" value="21"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="US"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21\bin"/>
-    <property name="sun.java.command" value="C:\Users\MA LAPTOP\AppData\Local\Temp\surefire2335752122067662888\surefirebooter-20261220095700097_3.jar C:\Users\MA LAPTOP\AppData\Local\Temp\surefire2335752122067662888 2026-12-20T09-56-59_333-jvmRun1 surefire-20261220095700097_1tmp surefire_0-20261220095700097_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\MA LAPTOP\AppData\Local\Temp\surefire13594462246892738948\surefirebooter-20261220100620773_3.jar C:\Users\MA LAPTOP\AppData\Local\Temp\surefire13594462246892738948 2026-12-20T10-06-20_384-jvmRun1 surefire-20261220100620773_1tmp surefire_0-20261220100620773_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="D:\AST-lab-project\Part-A-Cucumber\target\test-classes;D:\AST-lab-project\Part-A-Cucumber\target\classes;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-java\7.20.1\cucumber-java-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-core\7.20.1\cucumber-core-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-gherkin\7.20.1\cucumber-gherkin-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.20.1\cucumber-gherkin-messages-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\datatable\7.20.1\datatable-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-plugin\7.20.1\cucumber-plugin-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\docstring\7.20.1\docstring-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\html-formatter\21.7.0\html-formatter-21.7.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\MA LAPTOP\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.20.1\cucumber-junit-platform-engine-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\platform\junit-platform-engine\1.11.3\junit-platform-engine-1.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\platform\junit-platform-commons\1.11.3\junit-platform-commons-1.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\io\cucumber\cucumber-picocontainer\7.20.1\cucumber-picocontainer-7.20.1.jar;C:\Users\MA LAPTOP\.m2\repository\org\picocontainer\picocontainer\2.15\picocontainer-2.15.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\platform\junit-platform-suite\1.11.3\junit-platform-suite-1.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\platform\junit-platform-suite-api\1.11.3\junit-platform-suite-api-1.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.11.3\junit-platform-suite-engine-1.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.11.3\junit-platform-suite-commons-1.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\platform\junit-platform-launcher\1.11.3\junit-platform-launcher-1.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.3\junit-jupiter-5.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.3\junit-jupiter-api-5.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.3\junit-jupiter-params-5.11.3.jar;C:\Users\MA LAPTOP\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.3\junit-jupiter-engine-5.11.3.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -30,7 +31,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\MA LAPTOP\AppData\Local\Temp\surefire2335752122067662888\surefirebooter-20261220095700097_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\MA LAPTOP\AppData\Local\Temp\surefire13594462246892738948\surefirebooter-20261220100620773_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="21.0.9+7-LTS-338"/>
@@ -58,7 +59,7 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="65.0"/>
   </properties>
-  <testcase name="Add one item" classname="Shopping cart basics" time="0.278">
+  <testcase name="Add one item" classname="Shopping cart basics" time="0.265">
     <system-out><![CDATA[
 @smoke @regression
 Scenario: Add one item                  &amp#27;[90m# features/cart.feature:6&amp#27;[0m
@@ -69,7 +70,7 @@ Scenario: Add one item                  &amp#27;[90m# features/cart.feature:6&am
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m2.0&amp#27;[0m        &amp#27;[90m# steps.CartAssertionSteps.subtotal(double)&amp#27;[0m
 ]]></system-out>
   </testcase>
-  <testcase name="Adding the same item twice increases its quantity" classname="Shopping cart basics" time="0.061">
+  <testcase name="Adding the same item twice increases its quantity" classname="Shopping cart basics" time="0.059">
     <system-out><![CDATA[
 @regression
 Scenario: Adding the same item twice increases its quantity &amp#27;[90m# features/cart.feature:14&amp#27;[0m
@@ -82,7 +83,7 @@ Scenario: Adding the same item twice increases its quantity &amp#27;[90m# featur
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m6.0&amp#27;[0m                            &amp#27;[90m# steps.CartAssertionSteps.subtotal(double)&amp#27;[0m
 ]]></system-out>
   </testcase>
-  <testcase name="Remove an item" classname="Shopping cart basics" time="0.028">
+  <testcase name="Remove an item" classname="Shopping cart basics" time="0.055">
     <system-out><![CDATA[
 @smoke @regression
 Scenario: Remove an item                     &amp#27;[90m# features/cart.feature:24&amp#27;[0m
@@ -94,7 +95,7 @@ Scenario: Remove an item                     &amp#27;[90m# features/cart.feature
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m0.0&amp#27;[0m             &amp#27;[90m# steps.CartAssertionSteps.subtotal(double)&amp#27;[0m
 ]]></system-out>
   </testcase>
-  <testcase name="An empty cart costs nothing" classname="Shopping cart basics" time="0.026">
+  <testcase name="An empty cart costs nothing" classname="Shopping cart basics" time="0.025">
     <system-out><![CDATA[
 @smoke @regression
 Scenario: An empty cart costs nothing     &amp#27;[90m# features/cart.feature:33&amp#27;[0m
@@ -104,7 +105,7 @@ Scenario: An empty cart costs nothing     &amp#27;[90m# features/cart.feature:33
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe total should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m           &amp#27;[90m# steps.CartAssertionSteps.total(java.math.BigDecimal)&amp#27;[0m
 ]]></system-out>
   </testcase>
-  <testcase name="Calculate the subtotal of mixed items" classname="Shopping cart basics" time="0.03">
+  <testcase name="Calculate the subtotal of mixed items" classname="Shopping cart basics" time="0.058">
     <system-out><![CDATA[
 @regression
 Scenario: Calculate the subtotal of mixed items &amp#27;[90m# features/cart.feature:40&amp#27;[0m
@@ -118,7 +119,7 @@ Scenario: Calculate the subtotal of mixed items &amp#27;[90m# features/cart.feat
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m19.0&amp#27;[0m               &amp#27;[90m# steps.CartAssertionSteps.subtotal(double)&amp#27;[0m
 ]]></system-out>
   </testcase>
-  <testcase name="Charge shipping for a small order" classname="Shopping cart basics" time="0.025">
+  <testcase name="Charge shipping for a small order" classname="Shopping cart basics" time="0.031">
     <system-out><![CDATA[
 @regression
 Scenario: Charge shipping for a small order &amp#27;[90m# features/cart.feature:51&amp#27;[0m
@@ -129,7 +130,7 @@ Scenario: Charge shipping for a small order &amp#27;[90m# features/cart.feature:
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe total should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$45.00&amp#27;[0m            &amp#27;[90m# steps.CartAssertionSteps.total(java.math.BigDecimal)&amp#27;[0m
 ]]></system-out>
   </testcase>
-  <testcase name="Shipping is free for a qualifying order" classname="Shopping cart basics" time="0.023">
+  <testcase name="Shipping is free for a qualifying order" classname="Shopping cart basics" time="0.017">
     <system-out><![CDATA[
 @smoke @regression
 Scenario: Shipping is free for a qualifying order &amp#27;[90m# features/cart.feature:59&amp#27;[0m
@@ -140,7 +141,7 @@ Scenario: Shipping is free for a qualifying order &amp#27;[90m# features/cart.fe
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe total should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$60.00&amp#27;[0m                  &amp#27;[90m# steps.CartAssertionSteps.total(java.math.BigDecimal)&amp#27;[0m
 ]]></system-out>
   </testcase>
-  <testcase name="Refuse a quantity of zero" classname="Shopping cart basics" time="0.018">
+  <testcase name="Refuse a quantity of zero" classname="Shopping cart basics" time="0.031">
     <system-out><![CDATA[
 @negative @regression
 Scenario: Refuse a quantity of zero                               &amp#27;[90m# features/cart.feature:67&amp#27;[0m
@@ -150,7 +151,7 @@ Scenario: Refuse a quantity of zero                               &amp#27;[90m# 
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe quantity of &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m should be &amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m                           &amp#27;[90m# steps.CartAssertionSteps.quantity(java.lang.String,int)&amp#27;[0m
 ]]></system-out>
   </testcase>
-  <testcase name="Refuse an eleventh unit" classname="Shopping cart basics" time="0.016">
+  <testcase name="Refuse an eleventh unit" classname="Shopping cart basics" time="0.024">
     <system-out><![CDATA[
 @negative @regression
 Scenario: Refuse an eleventh unit                            &amp#27;[90m# features/cart.feature:74&amp#27;[0m
@@ -161,7 +162,7 @@ Scenario: Refuse an eleventh unit                            &amp#27;[90m# featu
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe quantity of &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m should be &amp#27;[0m&amp#27;[32m&amp#27;[1m10&amp#27;[0m                     &amp#27;[90m# steps.CartAssertionSteps.quantity(java.lang.String,int)&amp#27;[0m
 ]]></system-out>
   </testcase>
-  <testcase name="A removed item is no longer present" classname="Shopping cart basics" time="0.026">
+  <testcase name="A removed item is no longer present" classname="Shopping cart basics" time="0.095">
     <system-out><![CDATA[
 @negative @regression
 Scenario: A removed item is no longer present &amp#27;[90m# features/cart.feature:82&amp#27;[0m
@@ -175,7 +176,7 @@ Scenario: A removed item is no longer present &amp#27;[90m# features/cart.featur
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal should be &amp#27;[0m&amp#27;[32m&amp#27;[1m5.0&amp#27;[0m              &amp#27;[90m# steps.CartAssertionSteps.subtotal(double)&amp#27;[0m
 ]]></system-out>
   </testcase>
-  <testcase name="Example #1.1" classname="Discounts and boundary values" time="0.041">
+  <testcase name="Example #1.1" classname="Discounts and boundary values" time="0.075">
     <system-out><![CDATA[
 @regression
 Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features/discounts.feature:29&amp#27;[0m
@@ -193,7 +194,7 @@ Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping charge should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$5.00&amp#27;[0m                 &amp#27;[90m# steps.CartAssertionSteps.shipping(java.math.BigDecimal)&amp#27;[0m
 ]]></system-out>
   </testcase>
-  <testcase name="Example #1.2" classname="Discounts and boundary values" time="0.013">
+  <testcase name="Example #1.2" classname="Discounts and boundary values" time="0.054">
     <system-out><![CDATA[
 @regression
 Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features/discounts.feature:30&amp#27;[0m
@@ -211,7 +212,7 @@ Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping charge should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m                 &amp#27;[90m# steps.CartAssertionSteps.shipping(java.math.BigDecimal)&amp#27;[0m
 ]]></system-out>
   </testcase>
-  <testcase name="Example #1.3" classname="Discounts and boundary values" time="0.02">
+  <testcase name="Example #1.3" classname="Discounts and boundary values" time="0.059">
     <system-out><![CDATA[
 @regression
 Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features/discounts.feature:31&amp#27;[0m
@@ -229,7 +230,7 @@ Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping charge should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m                 &amp#27;[90m# steps.CartAssertionSteps.shipping(java.math.BigDecimal)&amp#27;[0m
 ]]></system-out>
   </testcase>
-  <testcase name="Example #1.4" classname="Discounts and boundary values" time="0.027">
+  <testcase name="Example #1.4" classname="Discounts and boundary values" time="0.025">
     <system-out><![CDATA[
 @regression
 Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features/discounts.feature:32&amp#27;[0m
@@ -247,7 +248,7 @@ Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping charge should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$5.00&amp#27;[0m                 &amp#27;[90m# steps.CartAssertionSteps.shipping(java.math.BigDecimal)&amp#27;[0m
 ]]></system-out>
   </testcase>
-  <testcase name="Example #1.5" classname="Discounts and boundary values" time="0.026">
+  <testcase name="Example #1.5" classname="Discounts and boundary values" time="0.037">
     <system-out><![CDATA[
 @regression
 Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features/discounts.feature:33&amp#27;[0m
@@ -265,7 +266,7 @@ Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping charge should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m                 &amp#27;[90m# steps.CartAssertionSteps.shipping(java.math.BigDecimal)&amp#27;[0m
 ]]></system-out>
   </testcase>
-  <testcase name="Example #1.6" classname="Discounts and boundary values" time="0.024">
+  <testcase name="Example #1.6" classname="Discounts and boundary values" time="0.019">
     <system-out><![CDATA[
 @regression
 Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features/discounts.feature:34&amp#27;[0m
@@ -283,7 +284,7 @@ Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping charge should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$5.00&amp#27;[0m                 &amp#27;[90m# steps.CartAssertionSteps.shipping(java.math.BigDecimal)&amp#27;[0m
 ]]></system-out>
   </testcase>
-  <testcase name="Example #1.7" classname="Discounts and boundary values" time="0.022">
+  <testcase name="Example #1.7" classname="Discounts and boundary values" time="0.033">
     <system-out><![CDATA[
 @regression
 Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features/discounts.feature:35&amp#27;[0m
@@ -301,7 +302,7 @@ Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping charge should be &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m                 &amp#27;[90m# steps.CartAssertionSteps.shipping(java.math.BigDecimal)&amp#27;[0m
 ]]></system-out>
   </testcase>
-  <testcase name="Example #2.1" classname="Unrecognized discount code" time="0.019">
+  <testcase name="Example #2.1" classname="Unrecognized discount code" time="0.038">
     <system-out><![CDATA[
 @regression @negative
 Scenario Outline: Apply a discount and calculate shipping &amp#27;[90m# features/discounts.feature:41&amp#27;[0m
